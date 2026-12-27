@@ -19,7 +19,7 @@ gettext:
 gmp:
 - '6'
 graphviz:
-- '14'
+- '16'
 libboost_devel:
 - '1.90'
 libboost_python_devel:
